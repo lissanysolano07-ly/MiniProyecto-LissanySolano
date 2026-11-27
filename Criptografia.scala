@@ -59,7 +59,6 @@ object Criptografia extends App {
 
   // =====================================
   // PRUEBA 1: CIFRADO CESAR
-  // =====================================
 
   println("----- CIFRADO CESAR -----")
 
@@ -79,7 +78,7 @@ object Criptografia extends App {
 
   // =====================================
   // PRUEBA 2: CIFRADO XOR
-  // =====================================
+
 
   println("\n----- CIFRADO XOR -----")
 
@@ -99,7 +98,6 @@ object Criptografia extends App {
 
   // =====================================
   // PRUEBA 3: MANEJO DE ERRORES
-  // =====================================
 
   println("\n----- MANEJO DE ERRORES -----")
 
